@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT-услуги и сопровождение — мониторинг, автоматизация, диагностика</title>
+<meta name="description" content="Дистанционные IT-услуги для небольших команд: мониторинг сервисов, автоматизация уведомлений и интеграций, сопровождение инфраструктуры, консультации. Цены и условия.">
+<style>
+  :root { --bg:#0f1115; --panel:#151922; --line:#252b37; --text:#e6e9ef; --muted:#9aa3b2; --accent:#5b8cff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom: 8px; }
+  .logo { width:38px; height:38px; border-radius:10px; background:linear-gradient(135deg,#5b8cff,#8f5bff); display:grid; place-items:center; font-weight:700; }
+  h1 { font-size:28px; line-height:1.25; margin: 18px 0 8px; }
+  .lead { color:var(--muted); max-width: 720px; margin: 0 0 28px; }
+  h2 { font-size:20px; margin: 36px 0 12px; }
+  h3 { font-size:16px; margin: 20px 0 6px; }
+  table { width:100%; border-collapse: collapse; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { text-align:left; padding: 12px 14px; border-bottom:1px solid var(--line); vertical-align: top; }
+  th { color:var(--muted); font-weight:600; font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+  tr:last-child td { border-bottom:0; }
+  .price { white-space:nowrap; font-weight:600; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .grid { display:grid; gap:14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:12px 18px; border-radius:10px; font-weight:600; margin: 8px 8px 0 0; }
+  .cta.secondary { background:transparent; border:1px solid var(--line); color:var(--text); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top:1px solid var(--line); padding-top: 18px; }
+  .req { font-size: 15px; }
+  .req b { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">IT</div>
+    <div>
+      <div><b>IT-услуги и сопровождение</b></div>
+      <div class="muted" style="font-size:14px">дистанционно · для небольших команд</div>
+    </div>
+  </header>
+
+  <h1>Мониторинг, автоматизация и сопровождение инфраструктуры</h1>
+  <p class="lead">
+    Помогаем небольшим командам держать сервисы под контролем: настраиваем проверки доступности и
+    уведомления о сбоях, поддерживаем сценарии автоматизации и интеграции, разбираем инциденты и
+    приводим в порядок резервное копирование. Всё удалённо, без продажи оборудования и лицензий.
+  </p>
+
+  <h2>Услуги и цены</h2>
+  <table>
+    <thead>
+      <tr><th>Услуга / тариф</th><th>Что входит</th><th>Формат цены</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>Базовый мониторинг</b><br><span class="muted">1 месяц</span></td>
+        <td>Проверка доступности сервисов, алерты о сбоях, базовая сводка по нагрузке.</td>
+        <td class="price">299 ₽</td>
+      </tr>
+      <tr>
+        <td><b>Автоматизация и боты</b><br><span class="muted">1 месяц</span></td>
+        <td>Поддержка сценариев уведомлений, интеграций по API/вебхукам и регулярных задач в рамках лимита.</td>
+        <td class="price">1 290 ₽</td>
+      </tr>
+      <tr>
+        <td><b>Сопровождение и диагностика</b><br><span class="muted">1 месяц</span></td>
+        <td>Разбор логов, проверка конфигураций, настройка резервного копирования и скриптов обслуживания.</td>
+        <td class="price">2 490 ₽</td>
+      </tr>
+      <tr>
+        <td><b>Индивидуальная консультация</b></td>
+        <td>Разбор задачи, подбор архитектуры и инструментов, оценка объёма работ под запрос клиента.</td>
+        <td class="price">По заявке<br><span class="muted">оценка после брифа</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Как заказать</h2>
+  <div class="grid">
+    <div class="card">
+      <h3 style="margin-top:0">1. Выберите услугу в боте</h3>
+      <p class="muted">Каталог, оформление и оплата — в Telegram-боте. Месячные услуги оплачиваются сразу, консультация — после согласования.</p>
+      <a class="cta" href="https://t.me/Quiet_Terminal_bot?start=consult">Открыть бота</a>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">2. Оплатите картой или через СБП</h3>
+      <p class="muted">Оплата на защищённой странице платёжного провайдера. Электронный чек формируется по 422-ФЗ (НПД).</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">3. Получите подтверждение</h3>
+      <p class="muted">После оплаты бот пришлёт номер заказа, контакты поддержки и статус обращения.</p>
+    </div>
+  </div>
+
+  <h2>Условия оказания услуг</h2>
+  <div class="card">
+    <ol>
+      <li>Услуги оказываются дистанционно.</li>
+      <li>Цены на месячные услуги указаны в таблице; оплата картой или через СБП.</li>
+      <li>Месячная услуга действует 30 дней с момента оплаты, продление — вручную.</li>
+      <li>Возврат рассчитывается по фактически неиспользованному сроку: до начала оказания услуги — 100%; для месячных услуг после начала — пропорционально оставшимся дням (прошла половина срока — 50%, осталось 10 из 30 дней — 33%); для индивидуальной консультации после начала — по согласованию, если услуга оказана не полностью. Возврат на карту/СБП в течение 3–10 рабочих дней, чек сторнируется.</li>
+      <li>Персональные данные обрабатываются только для исполнения заказа; политика безопасности — в боте (/privacy).</li>
+    </ol>
+  </div>
+
+  <h2>Реквизиты</h2>
+  <div class="card req">
+    <p><b>Исполнитель:</b> самозанятый, плательщик налога на профессиональный доход (НПД)</p>
+    <p><b>ИНН:</b> 772485153301</p>
+    <p><b>Связь:</b> Telegram-бот <a href="https://t.me/Quiet_Terminal_bot">@Quiet_Terminal_bot</a> — каталог, оформление, оплата и поддержка</p>
+    <p class="muted" style="margin-bottom:0">Отвечаем в рабочее время, обычно в течение 2 часов.</p>
+  </div>
+
+  <h2>Безопасность и данные</h2>
+  <div class="card">
+    <ul>
+      <li>Сервис не запрашивает и не хранит данные банковских карт, CVC/CVV и коды из SMS.</li>
+      <li>Оплата проходит на стороне платёжного провайдера по TLS и стандартам PCI DSS.</li>
+      <li>Обрабатываются только идентификатор Telegram, история заказов и обращения в поддержку; данные не передаются третьим лицам, кроме платёжного провайдера и случаев, предусмотренных законом.</li>
+      <li>По вопросам данных и удаления информации — в Telegram-бот @Quiet_Terminal_bot.</li>
+    </ul>
+  </div>
+
+  <footer>
+    © 2026 IT-услуги и сопровождение · самозанятый (НПД) · ИНН 772485153301 · ИНН ИНН по запросу<br>
+    <span class="muted">Сайт носит информационный характер и не является публичной офертой в понимании ст. 437 ГК РФ; условия оказания услуг — в боте.</span>
+  </footer>
+</div>
+</body>
+</html>
